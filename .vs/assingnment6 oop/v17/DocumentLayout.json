@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdproject\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\thirdproject\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdproject\\flatdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\thirdproject\\flatdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdproject\\regularuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\thirdproject\\regularuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdproject\\premiumuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\thirdproject\\premiumuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdproject\\guestuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\thirdproject\\guestuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|c:\\users\\fc\\desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACCFE22A-5E3D-4296-88A3-896EDEB43DA3}|assingnment6 oop\\assingnment6 oop.csproj|solutionrelative:assingnment6 oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\Program.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\Program.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\Program.cs",
+              "RelativeToolTip": "assingnment6 oop\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:16:21.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuestUser.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\GuestUser.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\thirdProject\\GuestUser.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\GuestUser.cs",
+              "RelativeToolTip": "assingnment6 oop\\thirdProject\\GuestUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:14:51.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PremiumUser.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\PremiumUser.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\thirdProject\\PremiumUser.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\PremiumUser.cs",
+              "RelativeToolTip": "assingnment6 oop\\thirdProject\\PremiumUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:13:56.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegularUser.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\RegularUser.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\thirdProject\\RegularUser.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\RegularUser.cs",
+              "RelativeToolTip": "assingnment6 oop\\thirdProject\\RegularUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:12:42.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlatDiscount.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\FlatDiscount.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\thirdProject\\FlatDiscount.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\FlatDiscount.cs",
+              "RelativeToolTip": "assingnment6 oop\\thirdProject\\FlatDiscount.cs",
+              "ViewState": "AgIAAAoAAACAmZmZmZkBwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:09:23.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Discount.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\Discount.cs",
+              "RelativeDocumentMoniker": "assingnment6 oop\\thirdProject\\Discount.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\assignment oop6\\assingnment6 oop\\assingnment6 oop\\thirdProject\\Discount.cs",
+              "RelativeToolTip": "assingnment6 oop\\thirdProject\\Discount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:06:35.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
